@@ -1,233 +1,140 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
-
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Paulo César – Desenvolvedor Full-Stack</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=DM+Sans:wght@300;400;500&display=swap"
-    rel="stylesheet" />
-  <link rel="stylesheet" href="styles.css" />
-  <style>
-
-  </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Paulo Barroca · Desenvolvedor Júnior e Suporte Técnico</title>
+<meta name="description" content="Portfólio de Paulo Cesar Silva Barroca, Recife-PE: Java, Spring Boot, React, e suporte técnico N1.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
 </head>
-
 <body>
+<header class="top">
+  <a class="logo" href="#inicio">PB</a>
+  <nav><a href="#experiencia">Experiência</a><a href="#projetos">Projetos</a><a href="#competencias">Competências</a><a href="#contato">Contato</a></nav>
+</header>
 
-  <nav>
-    <a class="nav-logo" href="#">PC</a>
-    <ul class="nav-links">
-      <li><a href="#skills">Skills</a></li>
-      <li><a href="#projects">Projetos</a></li>
-      <li><a href="#experience">Experiência</a></li>
-      <li><a href="#contact">Contato</a></li>
-    </ul>
-  </nav>
-
-  <!-- HERO -->
-  <div class="hero">
-    <div>
-      <p class="hero-label">Desenvolvedor Júnior | Estágio em Desenvolvimento</p>
-      <h1>Paulo Cesar<br />Silva Barroca</h1>
-      <p>Estudante do 3º período de Análise e Desenvolvimento de Sistemas, com sólidos conhecimentos em desenvolvimento
-        web e lógica de programação. Possui experiência prática com HTML, CSS, JavaScript, React, Node.js, Python e
-        Java. Destaca-se pela liderança técnica na sustentação de sistemas e administração de servidores, aplicando
-        conceitos de arquitetura de software, componentização e segurança cibernética.</p>
-      <div class="hero-btns">
-        <a class="btn btn-primary" href="https://github.com/Barroca07" target="_blank">GitHub</a>
-        <a class="btn btn-outline" href="#contact">Entrar em contato</a>
-      </div>
+<main>
+<section class="hero" id="inicio">
+  <div class="hero-text">
+    <p class="status"><span></span>Formado em ADS · disponível para vagas</p>
+    <h1>Paulo Barroca</h1>
+    <p class="role">Desenvolvedor júnior e suporte técnico em Recife.</p>
+    <p class="lead">Formado em Análise e Desenvolvimento de Sistemas. No Coren-PE, atendo chamados N1 e mantenho sistemas web em PHP. Nos projetos pessoais, construo aplicações full stack com Java, Spring Boot e React.</p>
+    <div class="actions">
+      <a class="btn primary" href="cv_paulo_barroca.pdf" download>Baixar currículo</a>
+      <a class="btn" href="https://github.com/Barroca07" target="_blank" rel="noopener">GitHub</a>
+      <a class="btn" href="https://www.linkedin.com/in/paulocbarroca/" target="_blank" rel="noopener">LinkedIn</a>
     </div>
-    <img class="avatar" src="profile.jpeg" alt="Paulo César" />
   </div>
+  <aside class="ticket" aria-label="Cartão de apresentação">
+    <div class="ticket-top"><img src="profile.jpeg" alt="Foto de Paulo Barroca" onerror="this.replaceWith(Object.assign(document.createElement('div'),{className:'ph',textContent:'PB'}))"><div><b>Atendimento</b><span>Senha SG 001</span></div></div>
+    <div class="ticket-cut"></div>
+    <ul><li><b>Cidade</b> Recife, PE</li><li><b>Stack</b> Java · Spring · React · PHP</li><li><b>Suporte</b> N1 · tickets · acesso remoto</li></ul>
+  </aside>
+</section>
 
-  <!-- SKILLS -->
-  <section id="skills">
-    <p class="section-label">Tecnologias</p>
-    <h2 class="section-title">Habilidades técnicas</h2>
-    <div class="skills-grid">
-      <div class="skill-card">
-        <h3>Front-End</h3>
-        <div class="tags">
-          <span class="tag blue">HTML5</span>
-          <span class="tag blue">CSS3</span>
-          <span class="tag blue">JavaScript</span>
-          <span class="tag blue">React (Hooks)</span>
-          <span class="tag blue">Flexbox & Grid</span>
-          <span class="tag blue">UI/UX (Noções)</span>
-        </div>
-      </div>
-      <div class="skill-card">
-        <h3>Back-End</h3>
-        <div class="tags">
-          <span class="tag">Java</span>
-          <span class="tag">PHP</span>
-          <span class="tag">Python</span>
-          <span class="tag">Node.js</span>
-          <span class="tag">APIs RESTful</span>
-        </div>
-      </div>
-      <div class="skill-card">
-        <h3>Banco de Dados & Servidores</h3>
-        <div class="tags">
-          <span class="tag amber">SQL</span>
-          <span class="tag amber">Modelagem de BD</span>
-          <span class="tag amber">cPanel / Mailjet</span>
-        </div>
-      </div>
-      <div class="skill-card">
-        <h3>Ferramentas & Outros</h3>
-        <div class="tags">
-          <span class="tag gray">Git & GitHub</span>
-          <span class="tag gray">Segurança Cibernética</span>
-        </div>
-      </div>
+<section id="experiencia">
+  <h2>Experiência</h2>
+  <article class="job">
+    <div class="when">Coren-PE<br>Recife, PE</div>
+    <div>
+      <h3>Estagiário de Tecnologia da Informação</h3>
+      <ul>
+        <li>Atendimento N1 por telefone, e-mail e sistema de tickets.</li>
+        <li>Diagnóstico e resolução de incidentes, identificação de causa raiz e acesso remoto para correções.</li>
+        <li>Atendimento técnico presencial e remoto; instalação e configuração de softwares.</li>
+        <li>Desenvolvimento e sustentação de sistemas web internos em PHP.</li>
+        <li>Integração e suporte a APIs RESTful; manipulação de dados em SQL.</li>
+        <li>Administração de servidores e serviços web (cPanel).</li>
+      </ul>
     </div>
-  </section>
-
-  <!-- PROJETOS -->
-  <section id="projects">
-    <p class="section-label">Portfólio</p>
-    <h2 class="section-title">Projetos</h2>
-    <div class="projects-grid">
-      <div class="project-card">
-        <p class="project-num">Projeto 01</p>
-        <h3>Sistema Web de Chamados (Web Ticket)</h3>
-        <p>Desenvolvimento de interface web para gerenciamento de chamados. Implementação de interações dinâmicas com
-          JavaScript. Foco em usabilidade e organização de informações.</p>
-        <div class="tags" style="margin-top: 0.25rem;">
-          <span class="tag blue">JavaScript</span>
-          <span class="tag blue">HTML5</span>
-          <span class="tag blue">CSS3</span>
-        </div>
-        <a class="project-link" href="https://barroca07.github.io/web_ticket/" target="_blank">Ver projeto →</a>
-      </div>
-      <div class="project-card">
-        <p class="project-num">Projeto 02</p>
-        <h3>Finboard – Gestão Financeira em Java</h3>
-        <p>Desenvolvimento de aplicação em Java focada na gestão e controle financeiro. Implementação de funcionalidades
-          de categorização de despesas e filtragem de dados por períodos mensais para análise de gastos. Estruturação
-          lógica do sistema orientada a objetos, visando a organização eficiente das informações e escalabilidade do
-          código.</p>
-        <div class="tags" style="margin-top: 0.25rem;">
-          <span class="tag blue">Java</span>
-          <span class="tag blue">Orientação a Objetos</span>
-        </div>
-        <a class="project-link" href="https://github.com/Barroca07/Finance-Java.git" target="_blank">Ver projeto →</a>
-      </div>
-      <div class="project-card">
-        <p class="project-num">Projeto 03</p>
-        <h3>Jogo da Velha com React</h3>
-        <p>Aplicação desenvolvida com React utilizando Hooks (useState) para controle de estado. Lógica de jogo completa
-          com atualização dinâmica da interface.</p>
-        <div class="tags" style="margin-top: 0.25rem;">
-          <span class="tag blue">React</span>
-          <span class="tag blue">Hooks</span>
-          <span class="tag blue">JavaScript</span>
-        </div>
-        <a class="project-link" href="https://barroca07.github.io/react_tic_tac_toe/" target="_blank">Ver projeto →</a>
-      </div>
+  </article>
+  <article class="job">
+    <div class="when">Coren-PE<br>Recife, PE</div>
+    <div>
+      <h3>Estagiário da Assessoria de Planejamento e Qualidade</h3>
+      <ul>
+        <li>Gestão do Plano Plurianual (PPA) do Coren-PE, parte do Planejamento Estratégico do Conselho.</li>
+        <li>Criação do Prontuário Eletrônico do paciente, para uso do enfermeiro em todas as especialidades, conforme a Resolução Cofen 736/2024.</li>
+        <li>Análise de contratos públicos (inexigibilidade, dispensa e pregão eletrônico).</li>
+        <li>Gerenciamento do projeto +Vida, que levou a doação de sangue e o cadastro de medula óssea ao interior de Pernambuco.</li>
+        <li>Programa de gestão Café com Qualidade, que acompanha as iniciativas estratégicas dos conselheiros e das chefias.</li>
+      </ul>
     </div>
-  </section>
+  </article>
+</section>
 
-  <!-- EXPERIÊNCIA -->
-  <section id="experience">
-    <p class="section-label">Trajetória</p>
-    <h2 class="section-title">Experiência & Formação</h2>
-    <div class="exp-list">
-      <div class="exp-item">
-        <div class="exp-meta">
-          <span class="exp-date">Atual</span>
-          <span class="exp-org">COREN-PE</span>
-        </div>
-        <div class="exp-info">
-          <h3>Estagiário de TI</h3>
-          <ul>
-            <li>Liderança na sustentação e evolução arquitetural do ecossistema de sistemas web internos.</li>
-            <li>Integração de sistemas via consumo de APIs RESTful.</li>
-            <li>Modelagem, cruzamento de dados e gestão em banco de dados (SQL).</li>
-            <li>Administração de servidores (cPanel, Mailjet), garantindo a integridade, segurança cibernética e
-              disponibilidade das aplicações hospedadas.</li>
-            <li>Atendimento técnico presencial e remoto, com foco na experiência do usuário.</li>
-            <li>Suporte a sistemas internos, diagnóstico e resolução de problemas técnicos, além de instalação e
-              configuração de softwares.</li>
-          </ul>
-        </div>
-      </div>
-      <div class="exp-item">
-        <div class="exp-meta">
-          <span class="exp-date">Atual</span>
-          <span class="exp-org">COREN-PE</span>
-        </div>
-        <div class="exp-info">
-          <h3>Estagiário de Suporte TI</h3>
-          <ul>
-            <li>Atendimento técnico presencial e remoto</li>
-            <li>Suporte a sistemas internos e diagnóstico de problemas</li>
-            <li>Instalação e configuração de softwares</li>
-            <li>Contato direto com usuários com foco em experiência</li>
-          </ul>
-        </div>
-      </div>
-      <div class="exp-item">
-        <div class="exp-meta">
-          <span class="exp-date">Conclusão Dez/2026</span>
-          <span class="exp-org">Faculdade</span>
-        </div>
-        <div class="exp-info">
-          <h3>Análise e Desenvolvimento de Sistemas – 3º período</h3>
-        </div>
-      </div>
-      <div class="exp-item">
-        <div class="exp-meta">
-          <span class="exp-date">Conclusão Ago/2026</span>
-          <span class="exp-org">Treina Recife</span>
-        </div>
-        <div class="exp-info">
-          <h3>Full Stack Java</h3>
-          <p style="font-size:0.88rem; color:var(--muted);">Curso voltado para desenvolvimento back-end com Java e
-            Spring Boot.</p>
-        </div>
-      </div>
-    </div>
-  </section>
+<section id="projetos">
+  <h2>Projetos</h2>
+  <div class="grid">
+    <article class="card wide">
+      <h3>Finboard</h3>
+      <p>Gestão financeira full stack: cadastro, edição e exclusão de transações, filtro por mês e gráfico de gastos por categoria. Build com Docker e deploy no Render.</p>
+      <p class="stack">Java 21 · Spring Boot · JPA · PostgreSQL (Supabase)</p>
+      <a href="https://github.com/Barroca07/Finance-Java" target="_blank" rel="noopener">Ver código</a>
+    </article>
+    <article class="card wide">
+      <h3>React Fliperama</h3>
+      <p>Seis jogos em React, com adversário por algoritmo Minimax no jogo da velha, login e ranking online.</p>
+      <p class="stack">React · Supabase · GitHub Pages</p>
+      <a href="https://barroca07.github.io/React_Fliperama/" target="_blank" rel="noopener">Abrir o jogo</a>
+    </article>
+    <article class="card">
+      <h3>Sistema de senhas</h3>
+      <p>Emissão de senhas por prioridade, chamada por guichê e painel com histórico.</p>
+      <p class="stack">React · Bootstrap</p>
+      <a href="https://barroca07.github.io/web_ticket/" target="_blank" rel="noopener">Abrir o sistema</a>
+    </article>
+    <article class="card">
+      <h3>Prontuário Eletrônico</h3>
+      <p>Prontuário do paciente para uso do enfermeiro, em todas as especialidades.</p>
+      <p class="stack">Projeto no Coren-PE</p>
+      <a href="https://prontuario-online-two.vercel.app/" target="_blank" rel="noopener">Abrir o sistema</a>
+    </article>
+    <article class="card">
+      <h3>PPA Coren-PE</h3>
+      <p>Acompanhamento do Plano Plurianual, com iniciativas e objetivos estratégicos, para apoiar as chefias.</p>
+      <p class="stack">Projeto no Coren-PE</p>
+      <a href="https://luizsarmentopereira.github.io/painel-ppa-coren-pe/" target="_blank" rel="noopener">Abrir o painel</a>
+    </article>
+    <article class="card">
+      <h3>Lumihub</h3>
+      <p>Sistema de gestão do Coren-PE para contratos, férias, chamados e processos dos setores. Acesso restrito a servidores.</p>
+      <p class="stack">Projeto no Coren-PE</p>
+    </article>
+  </div>
+</section
 
-  <!-- CONTATO -->
-  <section id="contact">
-    <p class="section-label">Vamos conversar</p>
-    <h2 class="section-title">Contato</h2>
-    <div class="contact-grid">
-      <a class="contact-item" href="mailto:paulobarroca.08@gmail.com">
-        <span class="contact-icon"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg></span>
-        paulobarroca.08@gmail.com
-      </a>
-      <a class="contact-item" href="tel:+5581987002567">
-        <span class="contact-icon"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg></span>
-        (81) 98700-2567
-      </a>
-      <a class="contact-item" href="https://github.com/Barroca07" target="_blank">
-        <span class="contact-icon"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path></svg></span>
-        github.com/Barroca07
-      </a>
-      <a class="contact-item" href="https://www.linkedin.com/in/paulocbarroca/" target="_blank">
-        <span class="contact-icon"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path><rect x="2" y="9" width="4" height="12"></rect><circle cx="4" cy="4" r="2"></circle></svg></span>
-        LinkedIn
-      </a>
-      <a class="contact-item" href="#">
-        <span class="contact-icon"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg></span>
-        Recife – PE
-      </a>
-    </div>
-  </section>
+<section id="competencias">
+  <h2>Competências</h2>
+  <dl class="skills">
+    <dt>Suporte</dt><dd>Atendimento N1, sistema de tickets, diagnóstico de incidentes, acesso remoto, instalação de softwares</dd>
+    <dt>Back-end</dt><dd>PHP, Java, Spring Boot, APIs REST, Python, Flask</dd>
+    <dt>Front-end</dt><dd>JavaScript, React, HTML5, CSS3, Bootstrap</dd>
+    <dt>Dados</dt><dd>SQL, PostgreSQL, MySQL, Supabase</dd>
+    <dt>Ferramentas</dt><dd>Git, GitHub, Docker, cPanel, Mailjet, Render, Scrum</dd>
+    <dt>Idioma</dt><dd>Inglês básico</dd>
+  </dl>
+  <h3 class="sub">Formação</h3>
+  <ul class="edu">
+    <li><b>Tecnólogo em Análise e Desenvolvimento de Sistemas</b> UNINASSAU · fev/2025 a dez/2026</li>
+    <li><b>Formação do Zero ao Full Stack (Java), 168h</b> Treina Recife · jan/2026 a set/2026</li>
+  </ul>
+</section>
 
-  <footer>
-    Feito com dedicação por Paulo César · 2025
-  </footer>
-
-
+<section id="contato">
+  <h2>Vamos conversar?</h2>
+  <p class="lead">Procuro minha primeira vaga como desenvolvedor ou em suporte técnico, em Recife (presencial ou híbrido) ou remoto.</p>
+  <div class="actions">
+    <a class="btn primary" href="mailto:paulobarroca.08@gmail.com">paulobarroca.08@gmail.com</a>
+    <a class="btn" href="https://wa.me/5581987002567" target="_blank" rel="noopener">WhatsApp (81) 98700-2567</a>
+  </div>
+</section>
+</main>
+<footer>Paulo Cesar Silva Barroca · Recife, PE · 2026</footer>
+<script src="script.js"></script>
 </body>
-
 </html>
